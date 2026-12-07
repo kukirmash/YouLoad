@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="17" fill="#252526" stroke="#575655" stroke-width="2"/>
-  <g stroke="#eeeae4" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" fill="none">
-    <path d="M32 14v23m-10-9 10 10 10-10"/>
-    <path d="M16 40v5a4 4 0 0 0 4 4h24a4 4 0 0 0 4-4v-5"/>
-  </g>
+  <defs>
+    <linearGradient id="coral" x2="0.85" y2="1">
+      <stop stop-color="#ff9678"/>
+      <stop offset="1" stop-color="#f05861"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#coral)" fill-rule="evenodd" d="
+    M16 5h32a9 9 0 0 1 9 9v17a7 7 0 0 1-3 5.7L35 50a5.2 5.2 0 0 1-6 0L10 36.7A7 7 0 0 1 7 31V14a9 9 0 0 1 9-9Z
+    M26 17.5a1.6 1.6 0 0 1 2.4-1.4l14 8a1.6 1.6 0 0 1 0 2.8l-14 8a1.6 1.6 0 0 1-2.4-1.4Z"/>
+  <rect x="12" y="54" width="40" height="6" rx="3" fill="#fa8575"/>
 </svg>
