@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=YouLoad
+Comment=Скачать видео или фрагмент с YouTube
+Exec=youload
+Icon=youload
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=YouTube;video;download;видео;скачать;
