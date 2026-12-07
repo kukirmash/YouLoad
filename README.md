@@ -1,8 +1,8 @@
-<p align="center"><img src="youload.svg" width="64" height="64" alt=""></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kukirmash/YouLoad/e08c39f3f0f67717158f1d95b6ad4927a406a7d3/youload.svg" width="80" height="80" alt="Логотип YouLoad: коралловая стрелка с треугольником воспроизведения."></p>
 <h1 align="center">YouLoad</h1>
 <p align="center">Скачать видео с YouTube целиком или вырезать нужный момент.<br>Нативное приложение для Linux на GTK&nbsp;4.</p>
 
-<p align="center"><img src="docs/youload.png" width="620" alt="Окно YouLoad: ссылка на видео, границы фрагмента, качество, формат, папка назначения и кнопка «Скачать»."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kukirmash/YouLoad/e08c39f3f0f67717158f1d95b6ad4927a406a7d3/docs/youload.png" width="620" alt="Окно YouLoad: ссылка на видео, границы фрагмента, качество, формат, папка назначения и кнопка «Скачать»."></p>
 
 ## Установка на CachyOS и Arch Linux
 
